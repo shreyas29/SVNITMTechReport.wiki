@@ -3,7 +3,7 @@ Welcome to the SVNITMTechReport wiki!
 Step 1: Download and Install:
 
 1) Miktex - http://miktex.org/download
-2) Texstudio editor - http://www.texstudio.org/
+2) Texstudio editor - http://www.texstudio.org/ or Texmaker editor - http://www.xm1math.net/texmaker/download.html
 
 Use XeLatex compiler to compile MainReport.tex in TexMaker to generate pdf.
 Use XeLatex -> BibTex -> XeLatex -> XeLatex compilation sequence in Texmaker to compile bibliography.
