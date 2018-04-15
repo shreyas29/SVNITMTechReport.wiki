@@ -1,4 +1,4 @@
-Welcome to the SVNITMTechReport wiki!
+Welcome to the wiki!
 
 Step 1: Download and Install:
 
